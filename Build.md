@@ -24,7 +24,7 @@ struct ST_ZOOM {
 ```
 
 ### dllmain.c
-* STX構造体を編集する
+* STX構造体を編集
 ```cpp
 STX zoom= {
     "zoom",
