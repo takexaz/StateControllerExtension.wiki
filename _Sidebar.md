@@ -1,3 +1,3 @@
-[[Home]]
-[[Setup]]
-[[Build]]
+* [[Home]]
+* [[Setup]]
+* [[Build]]
